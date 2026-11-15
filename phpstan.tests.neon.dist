@@ -27,9 +27,6 @@ parameters:
         - php
         - phpt
 
-    excludePaths:
-        - tests/temp/*
-
     ignoreErrors:
         - '~Call to static method Tester\\Assert::(type|count|same|notSame)\(\) with .* and .* will always evaluate to true\.~'
         - # intended for test
