@@ -68,6 +68,7 @@
       }
     }
 
+    var lastUploadNumber = 0;
     class FileUpload {
       constructor($fileUpload, files) {
         var name = '';
@@ -92,7 +93,8 @@
         this.error = null;
         this.$filesContainer = $fileUpload.find('[data-file-upload-role=files]');
         this.$file = this.createUI();
-        var uid = [name, size, Math.floor(Math.random() * 2 ** 32)].join('|');
+        lastUploadNumber++;
+        var uid = [name, size, lastUploadNumber].join('|');
         this.fileListItem = {
           name,
           size,

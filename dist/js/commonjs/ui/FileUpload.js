@@ -3,6 +3,8 @@
 var $ = require('jquery');
 var FilesList = require('./FilesList.js');
 
+let lastUploadNumber = 0;
+
 class FileUpload {
 
     constructor($fileUpload, files) {
@@ -30,7 +32,8 @@ class FileUpload {
         this.$filesContainer = $fileUpload.find('[data-file-upload-role=files]');
         this.$file = this.createUI();
 
-        const uid = [name, size, Math.floor(Math.random() * 2**32)].join('|');
+        lastUploadNumber++;
+        const uid = [name, size, lastUploadNumber].join('|');
         this.fileListItem = {name, size, type, uid};
         this.fileList = new FilesList($fileUpload);
         this.fileList.add(this.fileListItem);
