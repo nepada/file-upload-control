@@ -128,6 +128,8 @@ All standard Nette file upload related validations work as expected. Furthermore
 
 This package comes with client side built on top of [blueimp-file-upload](https://www.npmjs.com/package/blueimp-file-upload). It is published as npm package [@nepada/file-upload-control](https://www.npmjs.com/package/@nepada/file-upload-control).
 
+jQuery 4 is not supported, because blueimp-file-upload does not work with it. Use jQuery 3.
+
 ![Bootstrap 4 theme](docs/example.png)
 
 #### Using precompiled bundle
